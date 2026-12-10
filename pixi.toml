@@ -1,0 +1,18 @@
+[workspace]
+name = "codex-dsp"
+channels = ["conda-forge"]
+# Add your machine's platform if it is missing, e.g. `pixi workspace platform add osx-arm64`
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.13.*"
+verilator = "5.054.*"   # brings its own C++ compiler and make
+numpy = ">=2"
+matplotlib = "*"
+pytest = "*"
+
+[pypi-dependencies]
+cocotb = "==2.1.0"      # includes the built-in Python runner (cocotb_tools.runner)
+
+[tasks]
+test = "pytest"

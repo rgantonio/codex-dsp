@@ -1,0 +1,8 @@
+.pixi/
+sim_build/
+__pycache__/
+*.result.xml
+results.xml
+*.vcd
+*.fst
+.pytest_cache/

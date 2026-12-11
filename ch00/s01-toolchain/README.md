@@ -69,7 +69,7 @@ Before you run anything, answer this in one sentence: why does the testbench dri
 From the repository root:
 
 ```bash
-pixi run pytest ch00-s01-toolchain/ -v
+pixi run pytest ch00/s01-toolchain/ -v
 ```
 
 The first run compiles the simulator, so it takes a few seconds. You should see `1 passed`.
@@ -91,7 +91,7 @@ In `test_counter()`, add `waves=True` to both `runner.build(...)` and `runner.te
 
 ## Done when
 
-- [ ] `pixi run pytest ch00-s01-toolchain/` passes on your machine.
+- [ ] `pixi run pytest ch00/s01-toolchain/` passes on your machine.
 - [ ] `pixi.lock` is committed.
 - [ ] You saw both deliberate failures in Task 5 and can explain each one.
 

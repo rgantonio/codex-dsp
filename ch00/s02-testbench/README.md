@@ -60,9 +60,9 @@ When an assertion fails, the message should say which cycle failed and what the 
 ## Task 4 — Run it against the design and the practice mutants (10 min)
 
 ```bash
-pixi run pytest ch00-s02-testbench/ -v              # real design: must PASS
-MUTANT=p1 pixi run pytest ch00-s02-testbench/ -v    # must FAIL
-MUTANT=p2 pixi run pytest ch00-s02-testbench/ -v    # must FAIL
+pixi run pytest ch00/s02-testbench/ -v              # real design: must PASS
+MUTANT=p1 pixi run pytest ch00/s02-testbench/ -v    # must FAIL
+MUTANT=p2 pixi run pytest ch00/s02-testbench/ -v    # must FAIL
 ```
 
 Try **not** to open the mutant files until both fail. Then open them and check that your testbench failed for the right reason.

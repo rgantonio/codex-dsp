@@ -1,5 +1,5 @@
 .pixi/
-sim_build/
+sim_build*/
 __pycache__/
 *.result.xml
 results.xml
